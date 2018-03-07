@@ -8,6 +8,7 @@ Users are allowed to access and use the public functions directly, these will be
 * RRsetOutputDirectory
 * RRgetUnits
 * RRisStandard
+* RRisVariable
 * RRplot
 ### Private Functions
 * RRimportData
