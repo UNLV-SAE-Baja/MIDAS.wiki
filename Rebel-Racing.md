@@ -1,5 +1,4 @@
-### Welcome Home
-You've landed on the home page for UNLV SAE Baja's MIDAS Project. 
+### Our Team
 
 MIDAS referring to King Midas, the famous King from Greek Mythology. King Midas had the special ability to turn all that he touched, to gold; this power bestowed upon him by Dionysus, God of the Vine. Dionysus enchanted Midas with this ability because of his courteous treatment toward satyr Silenus. 
 
