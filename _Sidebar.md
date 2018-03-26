@@ -1,1 +1,1 @@
-* [Rebel Racing](google.com)
+* [Rebel Racing](https://github.com/UNLV-SAE-Baja/MIDAS/wiki/Rebel-Racing)
