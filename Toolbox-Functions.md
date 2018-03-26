@@ -9,7 +9,6 @@ Users are allowed to access and use the public functions directly, these will be
 * RRgetUnits
 * RRisStandard
 * RRisVariable
-* RRplot
 ### Private Functions
 * RRimportData
 * RRcreateDictionary
@@ -20,5 +19,6 @@ Users are allowed to access and use the public functions directly, these will be
 ## Work In Progress
 ### Public Functions
 * RRlinkVariableGUI
+* RRplot
 ### Private Functions
 * N/A
