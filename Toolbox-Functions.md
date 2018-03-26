@@ -5,7 +5,7 @@ Users are allowed to access and use the public functions directly, these will be
 * RRlinkVariable
 * RRunlinked
 * RRlinked
-* RRsetOutputDirectory
+* RRsetOutputLocation
 * RRgetUnits
 * RRisStandard
 * RRisVariable
