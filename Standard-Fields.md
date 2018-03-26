@@ -1,0 +1,5 @@
+Data files that this program will be subjected to may be dirty, unintuitive, and redundant. The RaceCapture Pro makes it easy to modify and add channels for sensors that will be important to study going forward. However, this process can sometimes make it difficult to distinguish individual channels when naming conventions become redundant (or channels are modified with reckless abandon). Just take a look at the variables for this input file rc_TopSpeed00.log:
+```
+"Interval"|"ms"|0|0|1,"Utc"|"ms"|0|0|1,"Battery"|"Volts"|0.0|50.0|1,"RPM"|""|0|10000|100,"EngineRPM"|""|0|10000|100
+```
+In this case, two variables are named similarly, "RPM" and "EngineRPM". This is from (probably me) rushing my job and specifying for RaceCapture to produce both of these channels. It's also why we can't have nice things. For this reason, the toolbox contains a list of Standard Fields that each variable that you want to use shall be 'linked' to in order to determine which variable we truly want to use.
